@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@media print { html, body { background: white } }
+
+/* ---- html2canvas-safe palette (no oklch) ---- */
+@layer components {
+  .input { @apply w-full rounded-xl border border-gray-200 px-3 py-2 outline-none bg-white focus:ring-2 focus:ring-indigo-500; }
+  .btn { @apply rounded-xl border border-gray-200 px-3 py-2 bg-gray-50 hover:bg-gray-100; }
+  .btn-primary { @apply rounded-xl px-4 py-2 bg-indigo-600 text-white hover:bg-indigo-700 shadow; }
+}
+
